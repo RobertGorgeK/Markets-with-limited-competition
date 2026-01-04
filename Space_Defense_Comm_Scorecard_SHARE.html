@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Space/Defense/Communications Scorecard (USD)</title>
+<style>
+:root {
+  --header-bg: #1F4E79;
+  --header-fg: #ffffff;
+  --row-alt: #fafafa;
+  --border: #d9d9d9;
+  --text: #111;
+  --muted: #555;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  color: var(--text);
+}
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+h1 {
+  font-size: 18px;
+  margin: 0;
+}
+.meta {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0;
+}
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 12px 0 14px 0;
+}
+#search {
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  min-width: 260px;
+}
+.small {
+  font-size: 12px;
+  color: var(--muted);
+}
+.table-wrap {
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+table.scorecard {
+  border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;
+  font-size: 13px;
+}
+table.scorecard th, table.scorecard td {
+  border: 1px solid var(--border);
+  padding: 8px;
+  vertical-align: top;
+  word-wrap: break-word;
+}
+table.scorecard th {
+  background: var(--header-bg);
+  color: var(--header-fg);
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  cursor: pointer;
+  user-select: none;
+}
+table.scorecard tr:nth-child(even) td {
+  background: var(--row-alt);
+}
+th .sort-indicator {
+  font-size: 11px;
+  margin-left: 6px;
+  opacity: 0.9;
+}
+@media (max-width: 720px) {
+  table.scorecard { font-size: 12px; }
+  #search { min-width: 180px; }
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Space/Defense/Communications Scorecard (Public Companies) - USD</h1>
+  <p class="meta">Built 2026-01-04 | Click a column header to sort | Use search to filter</p>
+</div>
+
+<div class="tools">
+  <input id="search" type="text" placeholder="Search (ticker, company, risk, segment, etc.)" aria-label="Search">
+  <span class="small" id="count"></span>
+</div>
+
+<div class="table-wrap">
+<table class="dataframe scorecard">
+  <thead>
+    <tr style="text-align: left;">
+      <th>Company</th>
+      <th>Ticker</th>
+      <th>Segment</th>
+      <th>Adj EBITDA / OEBITDA (latest cited)</th>
+      <th>Backlog / Orders (latest cited)</th>
+      <th>Backlog / Orders Numeric</th>
+      <th>Cash (latest cited)</th>
+      <th>Total Debt (latest cited)</th>
+      <th>Net Debt (latest cited)</th>
+      <th>Management (snapshot)</th>
+      <th>Safety Rank (1 safest)</th>
+      <th>Explosiveness Rank (1 most explosive)</th>
+      <th>Primary Risks</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>L3Harris Technologies</td>
+      <td>LHX</td>
+      <td>Defense / SATCOM / ISR / avionics</td>
+      <td>3987.00</td>
+      <td>Total backlog $34.2B; Orders $24.2B; Book-to-bill 1.14x</td>
+      <td>34200.00</td>
+      <td>615.000</td>
+      <td>12236.000</td>
+      <td>11621.000</td>
+      <td>Defense prime; stable leadership/portfolio discipline</td>
+      <td>1</td>
+      <td>6</td>
+      <td>Defense budget timing, program execution, integration/cost-out delivery</td>
+    </tr>
+    <tr>
+      <td>Iridium Communications</td>
+      <td>IRDM</td>
+      <td>LEO narrowband satellite network (IoT, voice/data)</td>
+      <td>NaN</td>
+      <td>Recurring service rev base; leverage metric disclosed</td>
+      <td>NaN</td>
+      <td>93.500</td>
+      <td>1800.000</td>
+      <td>1700.000</td>
+      <td>Long-tenured operator culture; capital return program</td>
+      <td>2</td>
+      <td>7</td>
+      <td>Competition/substitution at the margin; leverage; pricing pressure in some verticals</td>
+    </tr>
+    <tr>
+      <td>SES (incl. Intelsat consolidation)</td>
+      <td>SES</td>
+      <td>Multi-orbit (GEO/MEO) satellite connectivity (Gov, aero, media)</td>
+      <td>995.11</td>
+      <td>Gross backlog 7.1B; cash 965M; net leverage 3.7x</td>
+      <td>8321.91</td>
+      <td>1131.080</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>CEO Adel AlSaleh; integration execution is key</td>
+      <td>3</td>
+      <td>8</td>
+      <td>Integration risk; competitive pricing vs LEO; media structural decline</td>
+    </tr>
+    <tr>
+      <td>Viasat</td>
+      <td>VSAT</td>
+      <td>SATCOM (defense, mobility, broadband)</td>
+      <td>1500.00</td>
+      <td>FY2025 new contract awards $4.7B; liquidity $2.3B (Q1 FY26)</td>
+      <td>4700.00</td>
+      <td>1200.000</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Founder-led (Mark Dankberg)</td>
+      <td>6</td>
+      <td>5</td>
+      <td>Leverage/capex, competitive pressure (LEO), execution on next-gen satellites</td>
+    </tr>
+    <tr>
+      <td>Globalstar</td>
+      <td>GSAT</td>
+      <td>MSS / spectrum + emerging direct-to-device &amp; terrestrial uses</td>
+      <td>37.60</td>
+      <td>FY2025 revenue guidance $260$285M; adj EBITDA margin ~50%</td>
+      <td>NaN</td>
+      <td>346.300</td>
+      <td>418.700</td>
+      <td>72.400</td>
+      <td>CEO Paul Jacobs (ex-Qualcomm)</td>
+      <td>7</td>
+      <td>4</td>
+      <td>Customer concentration; spectrum/partner dependency; tech execution</td>
+    </tr>
+    <tr>
+      <td>EchoStar</td>
+      <td>SATS</td>
+      <td>Hughes sat broadband + Boost Mobile + spectrum assets</td>
+      <td>NaN</td>
+      <td>Enterprise backlog ~$1.6B (Q2 2025)</td>
+      <td>1600.00</td>
+      <td>4330.000</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Chair Charlie Ergen; CEO Hamid Akhavan; spectrum monetization underway</td>
+      <td>5</td>
+      <td>3</td>
+      <td>Deal/approval risk; capital structure complexity; operating volatility</td>
+    </tr>
+    <tr>
+      <td>AST SpaceMobile</td>
+      <td>ASTS</td>
+      <td>Direct-to-device satellite broadband</td>
+      <td>NaN</td>
+      <td>Pre-revenue scaling; capex-heavy buildout</td>
+      <td>NaN</td>
+      <td>1200.000</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Founder/CEO Abel Avellan</td>
+      <td>8</td>
+      <td>1</td>
+      <td>Execution/capex, regulatory, launch cadence, commercialization timing</td>
+    </tr>
+    <tr>
+      <td>Comtech Telecommunications</td>
+      <td>CMTL</td>
+      <td>Satellite &amp; mission-critical networks, troposcatter, public safety</td>
+      <td>9.60</td>
+      <td>Backlog $663M; liquidity $51M; book-to-bill 0.92x</td>
+      <td>663.00</td>
+      <td>43.635</td>
+      <td>236.466</td>
+      <td>192.831</td>
+      <td>CEO Ken Traub (appointed 2025)</td>
+      <td>4</td>
+      <td>2</td>
+      <td>Turnaround execution; liquidity; customer timing; margin durability</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<p class="small">This is a static, shareable HTML page. For editing, use the Excel/CSV versions.</p>
+
+<script>
+(function() {
+  const table = document.querySelector('table.scorecard');
+  const tbody = table.tBodies[0];
+  const rows = Array.from(tbody.rows);
+  const search = document.getElementById('search');
+  const count = document.getElementById('count');
+
+  // Add sort indicators
+  Array.from(table.tHead.rows[0].cells).forEach(th => {
+    const span = document.createElement('span');
+    span.className = 'sort-indicator';
+    span.textContent = '';
+    th.appendChild(span);
+  });
+
+  function updateCount() {
+    const visible = Array.from(tbody.rows).filter(r => r.style.display !== 'none').length;
+    count.textContent = visible + ' of ' + rows.length + ' rows';
+  }
+
+  // Search filter
+  search.addEventListener('input', function() {
+    const q = this.value.trim().toLowerCase();
+    rows.forEach(r => {
+      const text = r.textContent.toLowerCase();
+      r.style.display = (q === '' || text.indexOf(q) !== -1) ? '' : 'none';
+    });
+    updateCount();
+  });
+
+  // Sorting
+  let sortState = { idx: -1, asc: true };
+
+  function cellValue(row, idx) {
+    const t = row.cells[idx].textContent.trim();
+    // Try numeric parse (handles blanks)
+    const n = parseFloat(t.replace(/[^0-9.+-]/g, ''));
+    if (!isNaN(n) && t.match(/[0-9]/)) return { type: 'num', val: n };
+    return { type: 'str', val: t.toLowerCase() };
+  }
+
+  function setIndicators(activeIdx, asc) {
+    Array.from(table.tHead.rows[0].cells).forEach((th, i) => {
+      const ind = th.querySelector('.sort-indicator');
+      if (!ind) return;
+      ind.textContent = (i === activeIdx) ? (asc ? '▲' : '▼') : '';
+    });
+  }
+
+  Array.from(table.tHead.rows[0].cells).forEach((th, idx) => {
+    th.addEventListener('click', function() {
+      const asc = (sortState.idx === idx) ? !sortState.asc : true;
+      sortState = { idx, asc };
+
+      const sorted = rows.slice().sort((a,b) => {
+        const A = cellValue(a, idx);
+        const B = cellValue(b, idx);
+        if (A.type === 'num' && B.type === 'num') return asc ? (A.val - B.val) : (B.val - A.val);
+        return asc ? (A.val > B.val ? 1 : (A.val < B.val ? -1 : 0))
+                   : (A.val < B.val ? 1 : (A.val > B.val ? -1 : 0));
+      });
+
+      // Rebuild tbody in sorted order (preserving current filters)
+      sorted.forEach(r => tbody.appendChild(r));
+      setIndicators(idx, asc);
+      updateCount();
+    });
+  });
+
+  updateCount();
+})();
+</script>
+</body>
+</html>
